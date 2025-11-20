@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background: lightgray;
+    text-align: center;
+}
+
+h1 {
+    font-size: 22px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+/* Inputs básicos */
+select,
+input {
+    width: 200px;
+    padding: 5px;
+    margin: 5px 0;
+    border: 1px solid black;
+}
+
+/* Botones básicos */
+button {
+    padding: 5px 10px;
+    margin-top: 5px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Historial básico */
+#historial {
+    padding: 0;
+    list-style: none;
+    width: 250px;
+    margin: 10px auto;
+}
+
+#historial li {
+    background: #ddd;
+    padding: 5px;
+    margin-top: 5px;
+}

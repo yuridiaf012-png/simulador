@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancía Digital</title>
+    <link rel="stylesheet" href="css/miStyle.css">
+</head>
+<body>
+
+    <h1>Simulador de Alcancía Digital</h1>
+
+    <div class="container">
+
+        <h2>Agregar dinero</h2>
+        <select id="cantidad">
+            <option value="1">$1</option>
+            <option value="2">$2</option>
+            <option value="5">$5</option>
+            <option value="10">$10</option>
+            <option value="20">$20</option>
+            <option value="50">$50</option>
+            <option value="100">$100</option>
+            <option value="200">$200</option>
+            <option value="500">$500</option>
+        </select>
+        <button id="btnAgregar">Guardar dinero</button>
+
+        <h2>Retirar dinero</h2>
+        <input type="number" id="retiro" placeholder="Cantidad a retirar">
+        <button id="btnRetirar">Sacar dinero</button>
+
+        <h2>Saldo actual: <span id="saldo">$0</span></h2>
+
+        <h2>Historial de movimientos</h2>
+        <ul id="historial"></ul>
+
+    </div>
+
+    <script src="js/miScript.js"></script>
+</body>
+</html>
